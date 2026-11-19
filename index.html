@@ -524,6 +524,10 @@ footer a:hover{color:var(--orange);border-color:var(--orange)}
 @media (max-width:900px){.dots{display:none}}
 .totop{position:fixed;right:18px;bottom:18px;z-index:130;height:56px;padding:0 20px;white-space:nowrap;border-radius:999px;border:0;background:var(--orange);color:#fff;font-size:20px;font-weight:700;cursor:pointer;box-shadow:0 10px 30px -10px rgba(0,0,0,.5);opacity:0;transform:translateY(20px);pointer-events:none;transition:opacity .3s,transform .3s;font-family:var(--sans)}
 .totop.show{opacity:1;transform:none;pointer-events:auto}
+.totop{width:60px;height:60px;padding:0;background:none;box-shadow:none;border-radius:50%;filter:drop-shadow(0 8px 14px rgba(0,0,0,.45))}
+.totop img{width:100%;height:100%;display:block;animation:spin 14s linear infinite}
+@media (prefers-reduced-motion:reduce){.totop img{animation:none}}
+.totop i{position:absolute;left:50%;top:50%;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;background:#12305E;color:#fff;font-style:normal;font-size:20px;font-weight:800;line-height:30px;text-align:center;border:2px solid #fff}
 
 /* lightbox */
 .lb{position:fixed;inset:0;z-index:300;background:rgba(5,14,30,.94);display:none;align-items:center;justify-content:center;padding:60px 80px}
@@ -1064,7 +1068,7 @@ footer a:hover{color:var(--orange);border-color:var(--orange)}
 </footer>
 
 <nav class="dots" id="dots" aria-label="段落導覽"></nav>
-<button class="totop" id="totop" aria-label="回到頂端">↑ 頂端</button>
+<button class="totop" id="totop" aria-label="回到頂端"><img src="images/knot-logo.webp?v=1" alt="" aria-hidden="true"><i aria-hidden="true">↑</i></button>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="照片放大檢視">
   <button class="x" aria-label="關閉">×</button>
