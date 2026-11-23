@@ -571,15 +571,22 @@ footer a:hover{color:var(--orange);border-color:var(--orange)}
 .intro.hide{opacity:0;pointer-events:none}
 .intro-skip{position:absolute;right:20px;bottom:20px;z-index:2;background:rgba(5,14,30,.55);color:#E8EEF8;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:10px 18px;font-size:15px;cursor:pointer;backdrop-filter:blur(4px)}
 .intro-skip:hover{background:rgba(255,122,26,.9);border-color:transparent}
+.intro-ball{position:absolute;left:50%;top:50%;width:min(58vmin,460px);transform:translate(-50%,-50%);z-index:2;transition:opacity .5s ease;pointer-events:none}
+.intro-ball img{display:block;width:100%;height:auto;animation:spin 10s linear infinite}
+.intro-ball.gone{opacity:0}
+.intro video{position:relative;z-index:1}
 .intro-pending .rise>span{animation:none;opacity:0}
 @media (prefers-reduced-motion:reduce){.intro{display:none}.intro-pending .rise>span{animation:rise .9s var(--ease) both;opacity:1}}
 </style>
 <noscript><style>.intro-pending .rise>span{animation:rise .9s var(--ease) both!important;opacity:1!important}.intro{display:none!important}</style></noscript>
+<link rel="preload" href="images/intro-ball-720.mp4" as="video" media="(min-width: 768px)">
+<link rel="preload" href="images/intro-ball-540.mp4" as="video" media="(max-width: 767px)">
 </head>
 <body>
 <!-- ================= 開場動畫：橘色猴拳結球 5 秒，播完淡出進首頁 ================= -->
 <div class="intro" id="intro" aria-hidden="true">
-  <video id="introVideo" muted playsinline autoplay preload="auto" poster="images/intro-poster.webp">
+  <div class="intro-ball" id="introBall" aria-hidden="true"><img src="images/knot-logo.webp" alt=""></div>
+  <video id="introVideo" muted playsinline autoplay preload="auto">
     <source src="images/intro-ball-720.mp4" type="video/mp4" media="(min-width: 768px)">
     <source src="images/intro-ball-540.mp4" type="video/mp4">
   </video>
@@ -1407,6 +1414,10 @@ if(!RM&&matchMedia('(hover:hover) and (pointer:fine)').matches){
   if(seen||reduced){ done(); return; }
   var finished=false;
   function finish(){ if(finished) return; finished=true; try{ sessionStorage.setItem('rpl-intro-seen','1'); }catch(e){} done(); }
+  var ball=document.getElementById('introBall');
+  function hideBall(){ if(!ball) return; ball.classList.add('gone'); var b=ball; ball=null; setTimeout(function(){ if(b.parentNode) b.parentNode.removeChild(b); }, 600); }
+  v.addEventListener('playing', hideBall);
+  if(!v.paused && v.readyState>=3) hideBall();
   v.addEventListener('ended', finish);
   document.getElementById('introSkip').addEventListener('click', finish);
   v.addEventListener('error', finish);
