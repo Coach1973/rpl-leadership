@@ -571,7 +571,7 @@ footer a:hover{color:var(--orange);border-color:var(--orange)}
 .intro.hide{opacity:0;pointer-events:none}
 .intro-skip{position:absolute;right:20px;bottom:20px;z-index:2;background:rgba(5,14,30,.55);color:#E8EEF8;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:10px 18px;font-size:15px;cursor:pointer;backdrop-filter:blur(4px)}
 .intro-skip:hover{background:rgba(255,122,26,.9);border-color:transparent}
-.intro-ball{position:absolute;left:50%;top:50%;width:150vh;transform:translate(-50%,-50%);z-index:2;transition:opacity .3s ease;pointer-events:none}
+.intro-ball{position:absolute;left:50%;top:50%;width:150vh;transform:translate(-50%,-50%);z-index:2;pointer-events:none}
 .intro-ball img{display:block;width:100%;height:auto;animation:spin 10s linear infinite}
 .intro-ball.gone{opacity:0}
 .intro video{position:relative;z-index:1}
@@ -584,7 +584,7 @@ footer a:hover{color:var(--orange);border-color:var(--orange)}
 <link rel="preload" as="image" href="images/intro-ball-loader.webp">
 </head>
 <body>
-<!-- ================= 開場動畫 v4：橘色猴拳結球 5 秒，播完淡出進首頁；載入球 150vh 與影片開場球同大、0.3 秒交接；載入球改由開場後立即執行的提早腳本隱藏（影片一播或最多 1 秒就消失） ================= -->
+<!-- ================= 開場動畫 v5：橘色猴拳結球 5 秒，播完淡出進首頁；載入球 150vh 與影片開場球同大；載入球改由開場後立即執行的提早腳本隱藏（影片一播或最多 1 秒就消失），v5 拿掉 0.3 秒淡出、改瞬間隱藏，避免淡出時靜止球蓋住已縮小的影片球造成雙影 ================= -->
 <div class="intro" id="intro" aria-hidden="true">
   <div class="intro-ball" id="introBall" aria-hidden="true"><img src="images/intro-ball-loader.webp" alt=""></div>
   <video id="introVideo" muted playsinline autoplay preload="auto">
