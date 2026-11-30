@@ -1,31 +1,31 @@
 <!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
 <style>body{width:1080px;height:1920px}</style></head><body>
 <img class="bg" src="bg/bg-v.jpg">
-<div style="position:absolute;left:80px;top:80px;width:760px">
-  <div class="brand" style="font-size:34px"><img src="logo.webp" style="width:64px;height:64px">結繩領導學・企業講座</div>
-  <div class="tag" style="font-size:30px;padding:8px 26px;margin-top:44px">結繩生活學 系列一</div>
+<div style="position:absolute;left:80px;top:60px;width:760px">
+  <div class="brand" style="font-size:38px;gap:20px"><img src="logo.webp" style="width:110px;height:110px">結繩領導學・企業講座</div>
+  <div class="tag" style="font-size:30px;padding:8px 26px;margin-top:30px">結繩生活學 系列一</div>
   <h1 class="serif" style="font-size:112px;font-weight:900;line-height:1.15;margin-top:26px">人生不必<br><span class="or">一直緊繃</span></h1>
   <div style="font-size:44px;font-weight:500;margin-top:22px;color:#dfe6f2">工作與生活的<span class="or">鬆緊哲學</span></div>
-  <div class="badge" style="font-size:34px;padding:10px 24px;margin-top:34px"><span class="mono" style="font-size:58px">60</span>分鐘講座</div>
+  <div id="badge" class="badge" style="font-size:34px;padding:10px 24px;margin-top:30px"><span class="mono" style="font-size:58px">60</span>分鐘講座</div>
 </div>
-<div style="position:absolute;left:80px;top:800px;width:560px">
+<div style="position:absolute;left:80px;top:810px;width:320px">
   <div class="mono te" style="font-size:26px">COURSE OUTLINE</div>
   <div style="font-size:36px;font-weight:700;margin-top:6px">課程綱要</div>
-  <ol class="ol" style="margin-top:22px;font-size:40px">
+  <ol class="ol" style="margin-top:20px;font-size:38px">
     <li style="margin-bottom:22px"><span class="n" style="width:64px;height:64px;font-size:30px">01</span>溝通的藝術</li>
     <li style="margin-bottom:22px"><span class="n" style="width:64px;height:64px;font-size:30px">02</span>抗壓與韌性</li>
     <li><span class="n" style="width:64px;height:64px;font-size:30px">03</span>帶人與待人</li>
   </ol>
 </div>
-<div class="photo" style="position:absolute;right:150px;top:800px;width:290px;height:400px"><img src="richard.png"></div>
-<div class="result" style="position:absolute;left:80px;top:1190px;width:560px;padding:22px 26px;font-size:30px;line-height:1.55">
-  <div class="te" style="font-weight:700;font-size:28px;margin-bottom:6px">學習成果</div>改變人際溝通的技巧，<br>讓工作更順暢、生活更美好</div>
-<div style="position:absolute;left:80px;right:110px;top:1240px;padding-left:600px">
+<div id="ph" class="photo" style="position:absolute;left:420px;top:0;width:420px;height:610px"><img src="richard.png"></div>
+<div class="result" style="position:absolute;left:80px;top:1185px;width:320px;padding:14px 20px;font-size:24px;line-height:1.5">
+  <div class="te" style="font-weight:700;font-size:28px;margin-bottom:6px">學習成果</div>改變人際溝通的技巧，<br>讓工作更順暢、<br>生活更美好</div>
+<div id="nm" style="position:absolute;left:420px;top:0;width:440px;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap">
   <div style="font-size:24px;color:#dfe6f2">講師</div>
-  <div class="serif" style="font-size:46px;font-weight:900;line-height:1.2">蔡曜隆</div>
-  <div style="font-size:25px;font-weight:700" class="or">曜董 Richard Tsai</div>
+  <div class="serif" style="font-size:50px;font-weight:900;line-height:1.2">蔡曜隆</div>
+  <div style="font-size:26px;font-weight:700" class="or">曜董 Richard Tsai</div>
 </div>
-<ul class="roles" style="position:absolute;left:80px;right:80px;top:1400px;font-size:27px;line-height:1.75;columns:2;column-gap:30px">
+<ul class="roles" style="position:absolute;left:80px;width:800px;top:1400px;font-size:27px;line-height:1.75;columns:2;column-gap:30px">
   <li>《結繩領導學》作者</li><li>近 40 年大地工程・50 年結繩</li><li class="nw">BNI 台灣 國家培訓暨發展董事</li><li>光線尺顧問有限公司 負責人</li>
 </ul>
 <div class="cta" style="position:absolute;left:80px;right:80px;bottom:90px;height:300px;padding:30px 36px;display:flex;align-items:center;gap:34px">
@@ -37,4 +37,5 @@
   </div>
   <div style="text-align:center"><img class="qr" src="line-qr.png" style="width:200px;height:200px"><div style="font-size:24px;font-weight:700;margin-top:6px">LINE 官方帳號</div></div>
 </div>
+<script>document.fonts.ready.then(()=>{const b=document.getElementById("badge").getBoundingClientRect().top,p=document.getElementById("ph");p.style.top=b+"px";document.getElementById("nm").style.top=(b+p.offsetHeight+10)+"px";});</script>
 </body></html>

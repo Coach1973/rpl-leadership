@@ -7,7 +7,7 @@ body{font-family:"Noto Sans TC",sans-serif;color:#fff;background:#0B1E3D;overflo
 .or{color:#FF7A1A}.te{color:#1FB5A8}
 .nw{white-space:nowrap}
 .brand{display:flex;align-items:center;gap:14px;font-weight:700}
-.brand img{border-radius:50%;background:#fff}
+.brand img{display:block;filter:drop-shadow(0 6px 14px rgba(0,0,0,.45))}
 .tag{display:inline-block;background:#FF7A1A;color:#0B1E3D;font-weight:700;border-radius:999px}
 .badge{display:inline-flex;align-items:baseline;gap:6px;border:3px solid #FF7A1A;border-radius:14px;color:#FF7A1A;font-weight:700}
 .ol{list-style:none}
